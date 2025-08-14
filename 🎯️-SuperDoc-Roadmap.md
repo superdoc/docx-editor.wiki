@@ -1,4 +1,3 @@
-# 🎯️ SuperDoc Roadmap
 Last updated: August 14th 2025\
 Our biggest work-in-progress features and upgrades coming shortly
 \
