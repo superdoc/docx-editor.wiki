@@ -1,0 +1,20 @@
+# 🎯️ SuperDoc Roadmap
+Last updated: August 14th 2025\
+Our biggest work-in-progress features and upgrades coming shortly
+\
+\
+[Recent release notes](https://github.com/Harbour-Enterprises/SuperDoc/releases)\
+[Community discord](https://discord.com/invite/b9UuaZRyaB)
+
+
+## 📄 [Upgrade] Advanced Pagination - Target: Sept 2nd 2025 (HAR-9871)
+<div>While we have basic pagination now, this will support precisely rendering pages across advanced document content (such as complex tables that span multiple pages)</div>
+<img width="300" height="auto" alt="image" src="https://github.com/user-attachments/assets/aefcb985-5846-4a40-83e3-6e39be25dc12" style="text-align:left"/>
+
+## 🏛️ [New] Multi-column layout - Target: Sept 2nd 2025 (HAR-9871)
+<div>Advanced documents can support a multiple column layout (aka newspaper layout) within a page, where overflowing text from the first column dynamically extends into the second column. Note: this is different than supporting tables which we already launched.</div>
+<img width="385" height="auto" alt="image" src="https://github.com/user-attachments/assets/8a2c99de-6a8e-4382-9782-12a8660eb538" />
+
+## 🖼️ [Upgrade] Advanced image positioning - Target: Sept 30th 2025 (HAR-9435)
+<div>We are building out support for content-wrapped image placement as well as absolutely-positioned image placement (aka image stamps)</div>
+<img width="375" height="auto" alt="image" src="https://github.com/user-attachments/assets/25fb27de-e9d2-47d9-bbe9-e7f78d66b2da" />
