@@ -18,3 +18,9 @@ Our biggest work-in-progress features and upgrades coming shortly
 ## 🖼️ [Upgrade] Advanced image positioning - Target: Sept 30th 2025 (HAR-9435)
 <div>We are building out support for content-wrapped image placement as well as absolutely-positioned image placement (aka image stamps)</div>
 <img width="375" height="auto" alt="image" src="https://github.com/user-attachments/assets/25fb27de-e9d2-47d9-bbe9-e7f78d66b2da" />
+
+## 🤝 [New] SuperDoc API - Collaboration - Target: Sept 30th 2025 (HAR-10240)
+<div>We have <a href="https://docs.superdoc.dev/guide/collaboration">self-hostable library</a> now for realtime collaboration; however, we want to make it even easier for customers to get realtime collaboration up-and-running fast by offering an optional, cloud-hosted version of this too.</div>
+<img width="500" height="auto" alt="image" src="https://github.com/user-attachments/assets/0b882a86-efff-4916-8255-628ea2e510e3" />
+
+
