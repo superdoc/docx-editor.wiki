@@ -23,4 +23,6 @@ Our biggest work-in-progress features and upgrades coming shortly
 <div>We have a <a href="https://docs.superdoc.dev/guide/collaboration">self-hostable library</a> now for realtime collaboration; however, we want to make it even easier for customers to get realtime collaboration up-and-running fast by offering an optional, cloud-hosted version of this too.</div>
 <img width="500" height="auto" alt="image" src="https://github.com/user-attachments/assets/0b882a86-efff-4916-8255-628ea2e510e3" />
 
-
+## 🔒️ [New] Restricted editing (aka text locking) - Target: Sept 30th 2025 (HAR-9724)
+<div>We are adding support for locking targeted document content within the SuperDoc editor. Exported DOCX files would also still have this content locked when opened in MS Word. This is perfect for templatized documents where limited user editing is desired.</div>
+<img width="353" height="auto" alt="image" src="https://github.com/user-attachments/assets/a0bb2116-5165-41b8-92cb-15c59e2f6604" />
