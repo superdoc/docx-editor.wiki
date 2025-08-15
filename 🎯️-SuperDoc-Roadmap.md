@@ -7,7 +7,7 @@ Our biggest work-in-progress features and upgrades coming shortly
 
 
 ## 📄 [Upgrade] Advanced Pagination - Target: Sept 2nd 2025 (HAR-9871)
-<div>While we have basic pagination now, this will support precisely rendering pages across advanced document content (such as complex tables that span multiple pages)</div>
+<div>While we have basic pagination now, this will support precisely rendering pages across advanced document content (such as complex tables that span multiple pages).</div>
 <img width="300" height="auto" alt="image" src="https://github.com/user-attachments/assets/aefcb985-5846-4a40-83e3-6e39be25dc12" style="text-align:left"/>
 
 ## 🏛️ [New] Multi-column layout - Target: Sept 25th 2025 (HAR-9871)
