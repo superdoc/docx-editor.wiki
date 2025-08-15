@@ -1,4 +1,4 @@
-Last updated: August 14th 2025\
+Last updated: August 15th 2025\
 Our biggest work-in-progress features and upgrades coming shortly
 \
 \
@@ -10,7 +10,7 @@ Our biggest work-in-progress features and upgrades coming shortly
 <div>While we have basic pagination now, this will support precisely rendering pages across advanced document content (such as complex tables that span multiple pages).</div>
 <img width="300" height="auto" alt="image" src="https://github.com/user-attachments/assets/aefcb985-5846-4a40-83e3-6e39be25dc12" style="text-align:left"/>
 
-## 🏛️ [New] Multi-column layout - Target: Sept 30th 2025 (HAR-9871)
+## 🏛️ [New] Multi-column layout - Target: Sept 30th 2025 (HAR-10338)
 <div>Advanced documents can support a multiple column layout (aka newspaper layout) within a page, where overflowing text from the first column dynamically extends into the second column. Note: this is different than supporting tables which we already launched.</div>
 <img width="385" height="auto" alt="image" src="https://github.com/user-attachments/assets/8a2c99de-6a8e-4382-9782-12a8660eb538" />
 
