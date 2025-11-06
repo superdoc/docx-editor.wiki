@@ -4,23 +4,24 @@ Our biggest work-in-progress features and upgrades coming shortly
 [Recent release notes](https://github.com/Harbour-Enterprises/SuperDoc/releases)\
 [Community discord](https://discord.com/invite/b9UuaZRyaB)
 
+### ✨ [New] AI Methods - Target: November 7th 2025
+<div>We're introducing a new suite of methods, commands, and helpers to help you seamlessly bring AI into your workflow and programmatically update documents.</div>
+<img width="200" height="auto" alt="AI" src="https://github.com/user-attachments/assets/d2da7c52-00ce-4c28-951e-291976800800" />
 
-## 📄 [Upgrade] Advanced Pagination - Target: Oct 6th 2025 (HAR-9871) [*_updated_]
-<div>While we have basic pagination now, this will support precisely rendering pages across advanced document content (such as complex tables that span multiple pages).</div>
-<img width="300" height="auto" alt="image" src="https://github.com/user-attachments/assets/aefcb985-5846-4a40-83e3-6e39be25dc12" style="text-align:left"/>
+### 📄 [Upgrade] Advanced Pagination - Target: November 14th 2025
+<div>This will improve rendering fidelity and support precise pagination across advanced document content (such as complex tables that span multiple pages). </div>
+<img width="150" height="auto" alt="Pages" src="https://github.com/user-attachments/assets/9137a567-1621-4f3a-9219-18f205ea3bd6" />
 
-## 🏛️ [New] Multi-column layout - Target: Oct 27th (HAR-10338)
-<div>Advanced documents can support a multiple column layout (aka newspaper layout) within a page, where overflowing text from the first column dynamically extends into the second column. Note: this is different than supporting tables which we already launched.</div>
-<img width="385" height="auto" alt="image" src="https://github.com/user-attachments/assets/8a2c99de-6a8e-4382-9782-12a8660eb538" />
+### 🖼️ [Upgrade] Advanced List support - Target: November 30th 2025
+<div>We are re-tooling our handling of lists and tabbing to optimize rendering fidelity across the most complex lists.</div>
+<br></br>
+<img width="200" height="auto" alt="Lists" src="https://github.com/user-attachments/assets/e7636ae1-7ba4-4cd9-89a9-77977b8542c1" />
 
-## 🖼️ [Upgrade] Advanced image alignment - Target: Oct 27th 2025 (SUD-3)
-<div>We are building out support for content-wrapped image placement as well as absolutely-positioned image placement (aka image stamps)</div>
-<img width="375" height="auto" alt="image" src="https://github.com/user-attachments/assets/25fb27de-e9d2-47d9-bbe9-e7f78d66b2da" />
+### 🔃 [Upgrade] Import/Export Parity - Target: Dec 31st 2025
+<div>We are up-leveling our headless experience to preserving 100% XML fidelity on import and export. That's right, 100% fidelity.</div><br>
+<img width="375" height="auto" alt="Import:Export" src="https://github.com/user-attachments/assets/d54bcd23-449a-4174-a0ef-ec53fd81ccee" />
 
-## 🤝 [New] SuperDoc API - Collaboration - Target: Oct 30th 2025 (HAR-10240)
-<div>We have a <a href="https://docs.superdoc.dev/guide/collaboration">self-hostable library</a> now for realtime collaboration; however, we want to make it even easier for customers to get realtime collaboration up-and-running fast by offering an optional, cloud-hosted version of this too.</div>
-<img width="500" height="auto" alt="image" src="https://github.com/user-attachments/assets/0b882a86-efff-4916-8255-628ea2e510e3" />
+### 🔒️ [New] Content Locking - Target: Dec 31st 2025
+<div>We are adding support for locking structured content within the SuperDoc editor. Exported DOCX files would also still have this content locked when opened in MS Word. This is perfect for templatized documents where limited user editing is desired.</div>
+<img width="200" height="auto" alt="Lock" src="https://github.com/user-attachments/assets/0e4763d8-0189-4d99-a429-b20a61ea7a88" />
 
-## 🔒️ [New] Restricted editing (aka locking) - Target: Oct 30th 2025 (HAR-9724)
-<div>We are adding support for locking targeted document content within the SuperDoc editor. Exported DOCX files would also still have this content locked when opened in MS Word. This is perfect for templatized documents where limited user editing is desired.</div>
-<img width="353" height="auto" alt="image" src="https://github.com/user-attachments/assets/a0bb2116-5165-41b8-92cb-15c59e2f6604" />
