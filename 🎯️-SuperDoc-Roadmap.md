@@ -1,4 +1,4 @@
-Our biggest work-in-progress features and upgrades coming shortly
+Our biggest work-in-progress features and upgrades on the horizon.
 \
 \
 [Recent release notes](https://github.com/Harbour-Enterprises/SuperDoc/releases)\
