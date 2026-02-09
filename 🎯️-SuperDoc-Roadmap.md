@@ -1,23 +1,12 @@
 Our biggest work-in-progress features and upgrades on the horizon.
-\
-\
+
 [Recent release notes](https://github.com/Harbour-Enterprises/SuperDoc/releases)\
 [Community discord](https://discord.com/invite/b9UuaZRyaB)
+# Product Roadmap
+What’s recently available, what’s coming next, and what we’re exploring for the future.
 
-### 🖼️ [Upgrade] Advanced List support - Target: December 1st 2025
-<div>We are re-tooling our handling of lists and tabbing to optimize rendering fidelity across the most complex lists.</div>
-<br></br>
-<img width="175" height="auto" alt="Lists" src="https://github.com/user-attachments/assets/e7636ae1-7ba4-4cd9-89a9-77977b8542c1" />
-
-### 📄 [Major Upgrade] Advanced Pagination and Column Support - Target: December 15th 2025
-<div>Currently in Beta. This update will improve rendering fidelity and support precise pagination across advanced document content, such as complex tables that span multiple pages and columns. This upgrade bundles in major upgrades to performance and large document handling as well.</div>
-<img width="150" height="auto" alt="Pages" src="https://github.com/user-attachments/assets/9137a567-1621-4f3a-9219-18f205ea3bd6" />
-
-### 🔃 [Upgrade] Import/Export Parity - Target: Dec 31st 2025
-<div>We are up-leveling our headless experience to preserving 100% XML fidelity on import and export. That's right, 100% fidelity.</div><br>
-<img width="350" height="auto" alt="Import:Export" src="https://github.com/user-attachments/assets/d54bcd23-449a-4174-a0ef-ec53fd81ccee" />
-
-### 🔒️ [New] Content Locking - Target: Dec 31st 2025
-<div>We are adding support for locking structured content within the SuperDoc editor. Exported DOCX files would also still have this content locked when opened in MS Word. This is perfect for templatized documents where limited user editing is desired.</div>
-<img width="175" height="auto" alt="Lock" src="https://github.com/user-attachments/assets/0e4763d8-0189-4d99-a429-b20a61ea7a88" />
-
+| <h2 align="center">Available Now</h2> | <h2 align="center">Next</h2> |
+|---|---|
+| <div align="left" style="vertical-align: top;">**Advanced Pagination & Column Support**<br><small>Available · Breaking Change</small><br><br>We up-leveled our rendering fidelity to support precise pagination across advanced document content, including multi-column layouts. This is a major version upgrade with breaking changes—please review the full release notes here:<br>https://github.com/superdoc-dev/superdoc/releases/tag/v1.0.0</div> | <div align="left" style="vertical-align: top;">**Document Engine**<br><small>In Progress · AI-Native</small><br><br>We’re working on a Document API that gives your AI tools it can actually understand. Deterministic edits and explicit structure keep documents intact as AI modifies them.<br><br><small><em>Coming March 2, 2026</em></small></div> |
+| <div align="left" style="vertical-align: top;">**Import / Export Parity**<br><small>Available · Headless</small><br><br>We now support a fully headless import and export pipeline with 100% XML fidelity—preserving document structure and formatting end to end.</div> | <div align="left" style="vertical-align: top;">**Theming & Customization**<br><small>Planned · Customization</small><br><br>We’re building a flexible theming system with composable style primitives that let you control document appearance without coupling presentation to structure. This enables consistent branding, dynamic themes, and safe customization across environments.<br><br><small><em>Coming February 25, 2026</em></small></div> |
+| <div align="left" style="vertical-align: top;">**Automated Documentation**<br><small>Available · Docs</small><br><br>We’ve done major work to automate our documentation so it always stays accurate and up to date as SuperDoc evolves. Check out our docs at:<br>https://docs.superdoc.dev</div> | <div align="left" style="vertical-align: top;">**Structured Content Locking**<br><small>Planned · Doc Controls</small><br><br>We’re adding fine-grained locking for structured content variables, so critical fields can be protected while the rest of the document remains editable. This allows humans and AI to collaborate safely without overwriting source-of-truth data.<br><br><small><em>Coming February 16, 2026</em></small></div> |
